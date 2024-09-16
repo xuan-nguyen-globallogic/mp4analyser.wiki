@@ -2,7 +2,8 @@
 
 This discussion applies to the case where the mp4 file is self-contained, and has an 'mdat' box containing the media data and a 'moov' box containing the metadata that references the media data. 
 
-![./images/iso_file.png](./images/iso_file.png)
+![iso_file](https://github.com/user-attachments/assets/422e51e5-014a-4cc4-9685-a69a8a40dec9)
+
 
 (diagram from ISO/IEC 14496-12 – MPEG-4 Part 12)
 
